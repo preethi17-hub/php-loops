@@ -1,4 +1,4 @@
-# PHP Loops
+# PHP Loops...
 
 ## What it does
 Demonstrates for, while and foreach loops using a multiplication table.
